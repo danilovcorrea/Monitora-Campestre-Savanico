@@ -10,17 +10,19 @@ A ferramenta independente **Monitora Campestre Savânico - Alvo Global - Planeja
 
 ## Versão pública atual
 
-- Versão: `v3.0.9`
-- Build: `v3.0.9-20261209-r04`
-- Script principal: [`monitora_campsav_alvo_global_v3.0.9.R`](monitora_campsav_alvo_global_v3.0.9.R)
+- Versão: `v3.0.10`
+- Build: `v3.0.10-20261209-r01`
+- Script principal: [`monitora_campsav_alvo_global_v3.0.10.R`](monitora_campsav_alvo_global_v3.0.10.R)
 - Script canônico: [`monitora_campsav_alvo_global.R`](monitora_campsav_alvo_global.R)
-- Cópia congelada: [`releases/v3.0.9/`](releases/v3.0.9/)
-- Notas: [`RELEASE_NOTES_v3.0.9.md`](RELEASE_NOTES_v3.0.9.md)
-- Release: [v3.0.9](https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.9)
+- Cópia congelada: [`releases/v3.0.10/`](releases/v3.0.10/)
+- Notas: [`RELEASE_NOTES_v3.0.10.md`](RELEASE_NOTES_v3.0.10.md)
+- Release: [v3.0.10](https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.10)
+
+A v3.0.10 corrige a montagem do calendário por coleta quando as formações têm diferentes condições de estimabilidade.
 
 A linha de base acumulada exige pelo menos duas campanhas anteriores elegíveis da mesma unidade amostral. Os relatórios incorporam revisões do CBC sobre continuidade do esforço, denominadores, símbolos e evidência de fogo.
 
-A homologação desta compilação cobriu exemplos com uma, duas, três e quatro ou mais campanhas, incluindo uma única formação vegetacional. O [recibo público](docs/VALIDACAO_PUBLICACAO_v309.json) registra o hash e os perfis cobertos. A validação é específica às rodadas e aos modos ensaiados.
+A homologação desta compilação cobriu exemplos com uma, duas, três e quatro ou mais campanhas, incluindo uma única formação vegetacional. O [recibo público](docs/VALIDACAO_PUBLICACAO_v310.json) registra o hash e os perfis cobertos. A validação é específica às rodadas e aos modos ensaiados.
 
 A paginação de conjuntos extensos de evidências, introduzida na v3.0.8, continua integrada ao relatório detalhado e às auditorias de páginas, células e hashes.
 
@@ -40,7 +42,7 @@ Na homologação da v3.0.6, FNB, PNI e PNM tiveram execução integral e confer�
 
 ## Manual e início rápido
 
-Consulte o [guia operacional](GUIA_USUARIO_v3.0.9.md), o
+Consulte o [guia operacional](GUIA_USUARIO_v3.0.10.md), o
 [manual geral da v3.0.8 em PDF](manual_usuario/manual_usuario_v3.0.8.pdf) ou a
 [versão navegável em HTML](manual_usuario/manual_usuario_v3.0.8.html).
 
@@ -376,10 +378,10 @@ Não extraia ZIPs manualmente e não misture produtos antigos com a entrada brut
 ## Uso básico
 
 1. Crie uma pasta limpa de execução.
-2. Copie `monitora_campsav_alvo_global_v3.0.9.R` para a raiz.
+2. Copie `monitora_campsav_alvo_global_v3.0.10.R` para a raiz.
 3. Crie `input/` e coloque apenas os arquivos de entrada pertinentes.
 4. Ajuste o bloco operacional do início do script, se necessário.
-5. Execute no RStudio ou com `Rscript monitora_campsav_alvo_global_v3.0.9.R`.
+5. Execute no RStudio ou com `Rscript monitora_campsav_alvo_global_v3.0.10.R`.
 6. Confira os produtos em `output/`, o manual em `manual_usuario/`, o relatório
    de validação em `output/07_validacao/` e a trilha técnica em
    `log/`.
@@ -503,15 +505,15 @@ Uma publicação deve confirmar:
 
 ## Estrutura do repositório
 
-- `monitora_campsav_alvo_global_v3.0.9.R`: script versionado atual.
+- `monitora_campsav_alvo_global_v3.0.10.R`: script versionado atual.
 - `monitora_campsav_alvo_global.R`: script canônico atual.
 - `R_monitora_campsav_alvo_global.R` e `R/monitora_campsav_alvo_global.R`: espelhos canônicos.
 - `VERSION`: versão pública atual.
 - `CHANGELOG.md`: histórico público de mudanças.
-- `RELEASE_NOTES_v3.0.9.md`: notas da versão atual.
-- `GUIA_USUARIO_v3.0.9.md`: roteiro operacional resumido.
-- `release_assets/v3.0.9/`: conjunto mínimo de artefatos da release.
-- `releases/v3.0.9/`: cópia congelada da versão.
+- `RELEASE_NOTES_v3.0.10.md`: notas da versão atual.
+- `GUIA_USUARIO_v3.0.10.md`: roteiro operacional resumido.
+- `release_assets/v3.0.10/`: conjunto mínimo de artefatos da release.
+- `releases/v3.0.10/`: cópia congelada da versão.
 - `docs/`: políticas e documentação auxiliar.
 
 ## Uso auxiliar de IA generativa
@@ -527,7 +529,7 @@ Ferramentas de IA não substituem a validação humana, a execução local do sc
 ## Como citar
 
 ```text
-CORRÊA, Danilo V. Monitora Campestre-Savânico — Alvo Global. Versão v3.0.9. GitHub, 2026. Disponível em: https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.9. Acesso em: DD mês AAAA.
+CORRÊA, Danilo V. Monitora Campestre-Savânico — Alvo Global. Versão v3.0.10. GitHub, 2026. Disponível em: https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.10. Acesso em: DD mês AAAA.
 ```
 
 Repositório público: https://github.com/danilovcorrea/Monitora-Campestre-Savanico
