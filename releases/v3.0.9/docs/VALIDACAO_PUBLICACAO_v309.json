@@ -1,0 +1,23 @@
+{
+  "versao": "3.0.9",
+  "build": "v3.0.9-20261209-r04",
+  "sha256": "432ffa1436a469a7ced0644a3751f00d14de1c62e485057341f824418cdf2071",
+  "bytes_lf": 4805353,
+  "bytes_crlf": 4885905,
+  "homologacao_aprovada": true,
+  "minimo_anos_anteriores_elegiveis_por_ua": 2,
+  "aliases": [
+    "monitora_campsav_alvo_global_v3.0.9.R",
+    "monitora_campsav_alvo_global.R",
+    "R_monitora_campsav_alvo_global.R",
+    "R/monitora_campsav_alvo_global.R"
+  ],
+  "retomada_apos_renomeacao_ua_homologada": true,
+  "numeros_de_campanhas_nos_pilotos": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "formacao_unica_conferida": true
+}
