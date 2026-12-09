@@ -1,5 +1,15 @@
 # Changelog
 
+## v3.0.9 - 2026-12-09
+
+- Exige duas campanhas anteriores elegíveis da mesma UA para compor os pares
+  da linha de base acumulada. Aplica a regra a indicadores, composição e painéis.
+- Incorpora revisões do CBC à descrição de esforço, denominadores,
+  disponibilidade da evidência e símbolos efetivamente apresentados.
+- Grava e confere as páginas do índice na geração do DOCX quando o Word está disponível.
+- Preserva os aliases históricos de justificativas com renomeação cadastral de UA comprovada.
+- Registra a mudança metodológica e o escopo da conferência nas notas da versão.
+
 ## v3.0.8 - 2026-11-13
 
 - Divide evidências temporais extensas em partes legíveis, com fonte mínima de 7 pontos, sem descartar resultados.
