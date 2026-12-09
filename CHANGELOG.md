@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.0.10 — candidata
+
+- Uniformiza o esquema do modelo de calendário por coleta entre formações
+  com diferentes condições de estimabilidade. Os campos de suporte recebem
+  NA inteiro quando indisponíveis e os critérios e valores dos ajustes são
+  preservados.
+
 ## v3.0.9 - 2026-12-09
 
 - Exige duas campanhas anteriores elegíveis da mesma UA para compor os pares

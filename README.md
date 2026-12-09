@@ -8,12 +8,22 @@ A ferramenta independente **Monitora Campestre Savânico - Alvo Global - Planeja
 
 **[Manual do usuário em HTML](https://danilovcorrea.github.io/Monitora-Planejamento-Amostral/)** · [Manual em PDF](https://danilovcorrea.github.io/Monitora-Planejamento-Amostral/manual_usuario.pdf) · [Baixar a ferramenta](https://github.com/danilovcorrea/Monitora-Planejamento-Amostral/releases/latest).
 
+## Candidata v3.0.10
+
+A [candidata](monitora_campsav_alvo_global_v3.0.10.R) corrige a montagem da
+tabela de calendário por coleta quando um mesmo relatório reúne formações com
+diferentes condições de estimabilidade. O retorno de todos os grupos inclui
+as duas colunas de suporte como inteiros, com valores ausentes quando o
+diagnóstico não se aplica ao grupo.
+
+O [script canônico deste checkout](monitora_campsav_alvo_global.R) usa a
+candidata. A seção a seguir identifica a versão pública.
+
 ## Versão pública atual
 
 - Versão: `v3.0.9`
 - Build: `v3.0.9-20261209-r04`
 - Script principal: [`monitora_campsav_alvo_global_v3.0.9.R`](monitora_campsav_alvo_global_v3.0.9.R)
-- Script canônico: [`monitora_campsav_alvo_global.R`](monitora_campsav_alvo_global.R)
 - Cópia congelada: [`releases/v3.0.9/`](releases/v3.0.9/)
 - Notas: [`RELEASE_NOTES_v3.0.9.md`](RELEASE_NOTES_v3.0.9.md)
 - Release: [v3.0.9](https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.9)
