@@ -1,0 +1,33 @@
+{
+  "versao": "3.0.10",
+  "build": "v3.0.10-20261209-r01",
+  "sha256": "1fd386ff440f5662bea06dd4f15e3f1fd4853492c3b0d1fab11156504d495b7b",
+  "bytes_lf": 4805396,
+  "bytes_crlf": 4885948,
+  "homologacao_aprovada": true,
+  "aliases": [
+    "monitora_campsav_alvo_global_v3.0.10.R",
+    "monitora_campsav_alvo_global.R",
+    "R_monitora_campsav_alvo_global.R",
+    "R/monitora_campsav_alvo_global.R"
+  ],
+  "numeros_de_campanhas_nos_pilotos": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "formacao_unica_conferida": true,
+  "calendario_misto_conferido": true,
+  "testes_de_regressao": [
+    "Windows",
+    "WSL"
+  ],
+  "rodadas_completas": 5,
+  "tabelas_estatisticas_identicas": 100,
+  "csvs_analiticos_identicos": 409,
+  "referencias_word_confirmadas": 125,
+  "paginas_pdf_conferidas": 500,
+  "calendario_uc_cotejadas": 22,
+  "ucs_com_novas_colunas_de_diagnostico_vazias": 8
+}

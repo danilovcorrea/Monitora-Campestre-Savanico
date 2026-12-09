@@ -1,6 +1,6 @@
 # Changelog
 
-## v3.0.10 — candidata
+## v3.0.10 - 2026-12-09
 
 - Uniformiza o esquema do modelo de calendário por coleta entre formações
   com diferentes condições de estimabilidade. Os campos de suporte recebem
