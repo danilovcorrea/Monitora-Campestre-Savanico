@@ -10,7 +10,7 @@ nomes <- c(
   "monitora_cbc_v311_fogo_fonte_vazia","monitora_v306_ler",
   "monitora_v306_num","monitora_v306_dados","monitora_v306_par",
   "monitora_v306_form","monitora_v306_anos","monitora_v306_lacunas",
-  "monitora_v306_series","monitora_v306_classes","monitora_v306_evidencias",
+  "monitora_v311_flexao_quantidade","monitora_v306_series","monitora_v306_classes","monitora_v306_evidencias",
   "monitora_v306_epoca","monitora_v306_clima","monitora_v306_apos",
   "monitora_v306_fig_pos","monitora_v306_ref","monitora_v306_termos",
   "monitora_v306_amplo","monitora_relatorios_analiticos_gerar"
@@ -98,8 +98,8 @@ ev <- data.table::data.table(grupo_grafico="formas_vida_nativas",form_veg="campe
   tipo_metrica=c("cobertura","proporcao_relativa"),classe_mudanca=c("pares_insuficientes","inconclusivo"),ano_1=2025L,ano_2=2026L)
 gravar("nar_contrastes",ev)
 t <- amb$monitora_v306_evidencias(p,"formas_vida_nativas")
-stopifnot(contar(t,"Campestre")==1L,tem(t,"1 pares insuficientes"),
-  tem(t,"1 inconclusivos"),tem(t,"referência acumulada tem resultados próprios"))
+stopifnot(contar(t,"Campestre")==1L,tem(t,"1 resultado com pares insuficientes"),
+  tem(t,"1 resultado inconclusivo"),tem(t,"referência acumulada tem resultados próprios"))
 
 mod <- data.table::data.table(form_veg="campestre",status="NE",motivo="suporte insuficiente",amplitude_dias=10)
 gravar("calendario_modelos_por_coleta",mod)
