@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.0.13
+
+A v3.0.13 corrige a contagem de empates no teste de permutação pareada e a elegibilidade de subtipos de material botânico. Os resultados temporais, os intervalos e os destaques podem mudar. Gere uma nova rodada em pasta exclusiva e revise as interpretações antes de substituir produtos.
+
+Consulte as [notas da versão](RELEASE_NOTES_v3.0.13.md).
+
 ## v3.0.12 - 2026-12-22
 
 - Uniformiza a nota de acesso aos produtos técnicos e elimina as listas operacionais dos relatórios.
