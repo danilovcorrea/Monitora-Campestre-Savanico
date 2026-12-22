@@ -1,0 +1,61 @@
+{
+  "versao": "3.0.12",
+  "build": "v3.0.12-20261222-r04",
+  "sha256": "7a9af6696f128b86fb6a866b82379f0d1c1de4cee9c93cbaf905bd18da8f0ff2",
+  "sha256_base": "b14fb6b8da1fb5523d48b03e810c266a8baf90f62c655105cf2dc61873ebde8c",
+  "bytes_lf": 4835434,
+  "bytes_crlf": 4916310,
+  "homologacao_tecnica_aprovada": true,
+  "aliases": [
+    "monitora_campsav_alvo_global_v3.0.12.R",
+    "monitora_campsav_alvo_global.R",
+    "R_monitora_campsav_alvo_global.R",
+    "R/monitora_campsav_alvo_global.R"
+  ],
+  "replays_gerador_com_estatisticas_homologadas_ucs": 22,
+  "replays_gerador_contexto_fogo_clima_orbital_desativado": true,
+  "relatorios_gerador_rmd": 44,
+  "celulas_evidencia_com_campos_canonicos_identicos": 9121,
+  "rotulos_LB_IND_corrigidos": 1915,
+  "replay_documental_completo_ucs": 22,
+  "replay_documental_completo_fontes_RMD_MD": 88,
+  "replay_documental_completo_artefatos_contexto_identicos": 2400,
+  "replay_documental_completo_artefatos_G7_identicos": 5695,
+  "replay_documental_completo_linhas_tabelas_numeros_inalterados": 16064,
+  "rodada_integral_focalizada": {
+    "rodada_integral": true,
+    "RC_RV_stat_identicos": true,
+    "csv_estatisticos_identicos": 19,
+    "csv_contexto_identicos": 80,
+    "fogo_clima_ativados": true,
+    "orbital_desligado_sem_download": true,
+    "sha_candidato": "7a9af6696f128b86fb6a866b82379f0d1c1de4cee9c93cbaf905bd18da8f0ff2",
+    "elapsed_seconds": 246.8
+  },
+  "funcoes_iguais_estrutura": 1624,
+  "funcoes_alteradas_escopo_editorial": [
+    "monitora_clima_gerar",
+    "monitora_clima_inferencia",
+    "monitora_fogo_gerar",
+    "monitora_fogo_inferencia",
+    "monitora_relatorios_analiticos_epoca",
+    "monitora_relatorios_analiticos_gerar",
+    "monitora_relatorios_analiticos_graficos_editoriais",
+    "monitora_relatorios_analiticos_materializar_capa_docx",
+    "monitora_relatorios_analiticos_renderizar",
+    "monitora_stat_adicionar_caption_descritiva",
+    "monitora_v30_complementos",
+    "monitora_v305_editorial",
+    "monitora_v305_siglas",
+    "monitora_v305_siglas_no_texto",
+    "monitora_v306_amplo",
+    "monitora_v31_render_base"
+  ],
+  "funcoes_adicionadas": [
+    "monitora_v312_lb_estrutural",
+    "monitora_v312_nome_uc_publico",
+    "monitora_v312_publico_final"
+  ],
+  "funcoes_removidas": [],
+  "nota": "Os replays do gerador leram os dados estatísticos homologados e foram executados em R 4.3 (WSL), podendo variar a paginação e o arredondamento puramente visual em relação ao ambiente Windows R 4.6. Os replays documentais completos reutilizaram os contextos e representações gráficas aprovados e aplicaram o finalizador do candidato. A rodada integral focalizada em R 4.6 preservou os dados e produtos científicos e contextuais byte a byte. Nenhum teste importou dados no ambiente de produção."
+}
