@@ -10,19 +10,19 @@ A ferramenta independente **Monitora Campestre Savânico - Alvo Global - Planeja
 
 ## Versão pública atual
 
-- Versão: `v3.0.12`
-- Build: `v3.0.12-20261222-r04`
-- Script principal: [`monitora_campsav_alvo_global_v3.0.12.R`](monitora_campsav_alvo_global_v3.0.12.R)
+- Versão: `v3.0.13`
+- Build: `v3.0.13-20261222-r14`
+- Script principal: [`monitora_campsav_alvo_global_v3.0.13.R`](monitora_campsav_alvo_global_v3.0.13.R)
 - Script canônico: [`monitora_campsav_alvo_global.R`](monitora_campsav_alvo_global.R)
-- Cópia congelada: [`releases/v3.0.12/`](releases/v3.0.12/)
-- Notas: [`RELEASE_NOTES_v3.0.12.md`](RELEASE_NOTES_v3.0.12.md)
-- Release: [v3.0.12](https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.12)
+- Cópia congelada: [`releases/v3.0.13/`](releases/v3.0.13/)
+- Notas: [`RELEASE_NOTES_v3.0.13.md`](RELEASE_NOTES_v3.0.13.md)
+- Release: [v3.0.13](https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.13)
 
-A v3.0.12 uniformiza a orientação de acesso aos produtos técnicos dos relatórios analíticos e corrige rótulos, siglas, flexões e grafias editoriais. A recuperação e a conferência dos identificadores SISMonitora, a política de exportação por coleta da v3.0.11 e os procedimentos analíticos anteriormente homologados permanecem integrados.
+A v3.0.13 corrige a contagem de empates no teste de permutação pareada e a elegibilidade de subtipos de material botânico. Os resultados temporais, os intervalos e os destaques podem mudar. Gere uma nova rodada em pasta exclusiva e revise as interpretações antes de substituir produtos.
 
 A linha de base acumulada exige pelo menos duas campanhas anteriores elegíveis da mesma unidade amostral. Os relatórios incorporam revisões do CBC sobre continuidade do esforço, denominadores, símbolos e evidência de fogo.
 
-A homologação da nova apresentação abrangeu 22 UCs, incluindo exemplos com uma, duas, três e mais campanhas e uma única formação vegetacional, replays do gerador, reprodução editorial completa e uma execução integral focalizada com dados e produtos de contexto congelados. O [recibo público](docs/VALIDACAO_PUBLICACAO_v312.json) registra o hash e os perfis cobertos. A validação é específica às rodadas e aos modos ensaiados.
+Consulte o [registro de validação](docs/VALIDACAO_PUBLICACAO_v313.json) e o [guia da versão](GUIA_USUARIO_v3.0.13.md) para identificar os testes, os limites e as novas colunas de diagnóstico. No Windows, prefira o ZIP específico da release. O histórico do repositório contém nomes que diferem apenas pela capitalização.
 
 A paginação de conjuntos extensos de evidências, introduzida na v3.0.8, continua integrada ao relatório detalhado e às auditorias de páginas, células e hashes.
 
@@ -42,7 +42,7 @@ Na homologação da v3.0.6, FNB, PNI e PNM tiveram execução integral e confer�
 
 ## Manual e início rápido
 
-Consulte o [guia operacional](GUIA_USUARIO_v3.0.12.md), o
+Consulte o [guia operacional](GUIA_USUARIO_v3.0.13.md), o
 [manual geral da v3.0.8 em PDF](manual_usuario/manual_usuario_v3.0.8.pdf) ou a
 [versão navegável em HTML](manual_usuario/manual_usuario_v3.0.8.html).
 
@@ -378,10 +378,10 @@ Não extraia ZIPs manualmente e não misture produtos antigos com a entrada brut
 ## Uso básico
 
 1. Crie uma pasta limpa de execução.
-2. Copie `monitora_campsav_alvo_global_v3.0.12.R` para a raiz.
+2. Copie `monitora_campsav_alvo_global_v3.0.13.R` para a raiz.
 3. Crie `input/` e coloque apenas os arquivos de entrada pertinentes.
 4. Ajuste o bloco operacional do início do script, se necessário.
-5. Execute no RStudio ou com `Rscript monitora_campsav_alvo_global_v3.0.12.R`.
+5. Execute no RStudio ou com `Rscript monitora_campsav_alvo_global_v3.0.13.R`.
 6. Confira os produtos em `output/`, o manual em `manual_usuario/`, o relatório
    de validação em `output/07_validacao/` e a trilha técnica em
    `log/`.
@@ -482,8 +482,8 @@ O próprio script tenta instalar dependências ausentes. Em ambientes institucio
 | `MONITORA_GC_MODO` | `auto` | Controla a coleta de memória. |
 | `MONITORA_EXPORTAR_GRAFICOS` | `false` | Controla a exportação de gráficos. |
 | `MONITORA_EXPORTAR_KML` | `false` | Controla a exportação de KML. |
-| `MONITORA_STAT_BOOT` | `999` | Define reamostragens bootstrap. |
-| `MONITORA_STAT_PERM` | `999` | Define permutações estatísticas. |
+| MONITORA_STAT_BOOT | 1999 | Número inicial de reamostragens. Quantis escalares críticos podem exigir refinamento. |
+| MONITORA_STAT_PERM | 4999 | Solicitação inicial. Em simulação são usados pelo menos 999.999 sorteios escalares e 199.999 vetoriais. |
 
 ## Privacidade
 
@@ -505,15 +505,15 @@ Uma publicação deve confirmar:
 
 ## Estrutura do repositório
 
-- `monitora_campsav_alvo_global_v3.0.12.R`: script versionado atual.
+- `monitora_campsav_alvo_global_v3.0.13.R`: script versionado atual.
 - `monitora_campsav_alvo_global.R`: script canônico atual.
 - `R_monitora_campsav_alvo_global.R` e `R/monitora_campsav_alvo_global.R`: espelhos canônicos.
 - `VERSION`: versão pública atual.
 - `CHANGELOG.md`: histórico público de mudanças.
-- `RELEASE_NOTES_v3.0.12.md`: notas da versão atual.
-- `GUIA_USUARIO_v3.0.12.md`: roteiro operacional resumido.
-- `release_assets/v3.0.12/`: conjunto mínimo de artefatos da release.
-- `releases/v3.0.12/`: cópia congelada da versão.
+- `RELEASE_NOTES_v3.0.13.md`: notas da versão atual.
+- `GUIA_USUARIO_v3.0.13.md`: roteiro operacional resumido.
+- `release_assets/v3.0.13/`: conjunto mínimo de artefatos da release.
+- `releases/v3.0.13/`: cópia congelada da versão.
 - `docs/`: políticas e documentação auxiliar.
 
 ## Uso auxiliar de IA generativa
@@ -529,7 +529,7 @@ Ferramentas de IA não substituem a validação humana, a execução local do sc
 ## Como citar
 
 ```text
-CORRÊA, Danilo V. Monitora Campestre-Savânico — Alvo Global. Versão v3.0.12. GitHub, 2026. Disponível em: https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.12. Acesso em: DD mês AAAA.
+CORRÊA, Danilo V. Monitora Campestre-Savânico — Alvo Global. Versão v3.0.13. GitHub, 2026. Disponível em: https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.13. Acesso em: DD mês AAAA.
 ```
 
 Repositório público: https://github.com/danilovcorrea/Monitora-Campestre-Savanico

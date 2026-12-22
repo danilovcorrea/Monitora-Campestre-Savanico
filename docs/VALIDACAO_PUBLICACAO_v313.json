@@ -1,0 +1,17 @@
+{
+  "versao": "3.0.13",
+  "build": "v3.0.13-20261222-r14",
+  "sha256": "dc119473c59e51fb4325aa9f0a935d022fc367d103e10dcdefab5e40289c2d0c",
+  "base": "7a9af6696f128b86fb6a866b82379f0d1c1de4cee9c93cbaf905bd18da8f0ff2",
+  "m2_sha256": "582ec289810f44c037a38797400cac6560de3bb2a6dfffae5ec68a93fe7cf9e7",
+  "bytes_lf": 4902677,
+  "bytes_crlf": 4984633,
+  "verificacoes": [
+    "Leitura e ensaios sintéticos do R em Windows e Linux",
+    "Inversão dos sinais escalares e multivariados, empates, pares nulos, permutação de linhas e limites numéricos",
+    "Cadastro e renomeação, calendários mistos, linha de base e coortes de material botânico",
+    "Paginação de evidências em 17 casos gráficos e 5.892 verificações"
+  ],
+  "alcance": "Produtos de validação e de análise. Não houve importação no SISMonitora.",
+  "integracao": "Execução privada do programa nas 22 UCs com conferência de entradas, saídas e diagnósticos."
+}
