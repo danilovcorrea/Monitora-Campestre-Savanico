@@ -18,11 +18,12 @@ import v311_narrativa
 import v311_uuid
 import v311_flexao
 import v311_tabela_achados
+import v311_nota_ne
 
 BASE = ROOT / "monitora_campsav_alvo_global_v3.0.10.R"
 BASE_SHA = "1fd386ff440f5662bea06dd4f15e3f1fd4853492c3b0d1fab11156504d495b7b"
 ARTIFACT = ROOT / "monitora_campsav_alvo_global_v3.0.11.R"
-BUILD = "v3.0.11-20261221-r04"
+BUILD = "v3.0.11-20261221-r05"
 
 
 def extract_module(text):
@@ -46,6 +47,7 @@ def candidate(build=BUILD):
     begin, end, module = extract_module(text)
     edited = v311_complemento.apply(v311_layout.apply_module(v311_narrativa.apply(module)))
     edited = v311_tabela_achados.apply(v311_flexao.apply(edited))
+    edited = v311_nota_ne.apply(edited)
     encoded = base64.b64encode(lzma.compress(edited.encode("utf-8"), preset=9)).decode("ascii")
     payload = ",\n".join(f'"{part}"' for part in textwrap.wrap(encoded, 12000)) + "\n"
     result = text[:begin] + payload + text[end:]
