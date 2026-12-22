@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.0.12 - 2026-12-22
+
+- Uniformiza a nota de acesso aos produtos técnicos e elimina as listas operacionais dos relatórios.
+- Corrige flexões, expansão de siglas, grafias e a indicação editorial LB IND em recortes sem referência acumulada elegível.
+- Mantém os métodos, resultados canônicos, produtos técnicos e contratos de dados.
+
 ## v3.0.11 - 2026-12-21
 
 - Recupera e valida os identificadores de formulário, coleta e pontos na exportação SISMonitora.
