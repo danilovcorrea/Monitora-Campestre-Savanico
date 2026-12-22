@@ -1,5 +1,12 @@
 # Changelog
 
+## v3.0.11 - 2026-12-21
+
+- Recupera e valida os identificadores de formulário, coleta e pontos na exportação SISMonitora.
+- Permite decisões de atualização e inclusão por coleta, com planilhas separadas e manifestos.
+- Incorpora ajustes de apresentação dos relatórios, tabelas equivalentes de campanha única, notas condicionais, legendas e flexão de contagens.
+- Mantém os critérios estatísticos, a linha de base acumulada e o esquema dos registros validados.
+
 ## v3.0.10 - 2026-12-09
 
 - Uniformiza o esquema do modelo de calendário por coleta entre formações

@@ -1,0 +1,26 @@
+{
+  "versao": "3.0.11",
+  "build": "v3.0.11-20261221-r05",
+  "sha256": "b14fb6b8da1fb5523d48b03e810c266a8baf90f62c655105cf2dc61873ebde8c",
+  "sha256_base": "1fd386ff440f5662bea06dd4f15e3f1fd4853492c3b0d1fab11156504d495b7b",
+  "bytes_lf": 4834682,
+  "bytes_crlf": 4915543,
+  "homologacao_tecnica_aprovada": true,
+  "aliases": [
+    "monitora_campsav_alvo_global_v3.0.11.R",
+    "monitora_campsav_alvo_global.R",
+    "R_monitora_campsav_alvo_global.R",
+    "R/monitora_campsav_alvo_global.R"
+  ],
+  "rodadas_representativas_r03": 7,
+  "rodadas_curadoria_r03": 6,
+  "rodadas_rehomologacao_r04_r05": 2,
+  "reproducao_documental_r03_ucs": 22,
+  "reproducao_documental_r04_ucs": 3,
+  "funcoes_analiticas_identicas": 74,
+  "paginacao_cenarios": 17,
+  "paginacao_verificacoes": 5892,
+  "prova_exportacao_mista_xlsx": 8,
+  "analises_preservadas_entre_builds": true,
+  "nota": "Os testes estruturais de exportação não constituem importação em PRD. Consulte situação cadastral atual antes de liberar os lotes. As reproduções documentais com dados materializados diferem de execuções integrais."
+}
