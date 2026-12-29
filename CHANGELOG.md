@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.0.15
+
+A versão 3.0.15 acrescenta matrizes PDF vetoriais aos gráficos dos cadernos. Preserva os PNGs usados no Word e no HTML. O utilitário editorial opcional permite compor o PDF diagramado e aplicar compressão seletiva a fotografias e mapas.
+
+[Notas da versão](RELEASE_NOTES_v3.0.15.md) · [Regras e auditoria](docs/FIGURAS_VETORIAIS_v315.md)
+
 ## v3.0.14
 
 A versão 3.0.14 explicita as 15 categorias de plantas vasculares nos indicadores de herbáceas e lenhosas. Permite aplicar exceções documentadas por ponto de interceptação a trepadeiras nativas vivas. A regra padrão permanece ativa quando não há um lote de exceções.

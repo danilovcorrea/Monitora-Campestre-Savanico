@@ -1,0 +1,21 @@
+{
+  "versao": "3.0.15",
+  "build": "v3.0.15-20261229-r32",
+  "sha256": "63c5aa7add773b59ec1a8228bc4022237e81f3d7dd472140c2b20323ad2f92c6",
+  "anterior": "v3.0.14",
+  "sha256_anterior": "ceaa41044fa518dc1cb0bcd3609df4074919c77c8ee21439033befe73ee3068c",
+  "R": "4.6.0",
+  "testes": {
+    "anual": "PASS",
+    "coorte": "PASS",
+    "visitas_v315": "PASS",
+    "renomeacao": "PASS",
+    "paginacao": "PASS",
+    "figuras": "PASS",
+    "estrutura": "PASS",
+    "vetores": "PASS"
+  },
+  "figuras_de_referencia": 129,
+  "escopo": "Regressão do gerador, exportação vetorial e preservação das saídas PNG. A revisão editorial é etapa independente do cálculo.",
+  "composicao_pdf": "Teste sintético de recursos compartilhados, integridade e compressão seletiva."
+}

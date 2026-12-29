@@ -10,21 +10,25 @@ A ferramenta independente **Monitora Campestre Savânico - Alvo Global - Planeja
 
 ## Versão pública atual
 
-- Versão: `v3.0.14`
-- Build: `v3.0.14-20261228-r31`
-- Script principal: [`monitora_campsav_alvo_global_v3.0.14.R`](monitora_campsav_alvo_global_v3.0.14.R)
+- Versão: `v3.0.15`
+- Build: `v3.0.15-20261229-r32`
+- Script principal: [`monitora_campsav_alvo_global_v3.0.15.R`](monitora_campsav_alvo_global_v3.0.15.R)
 - Script canônico: [`monitora_campsav_alvo_global.R`](monitora_campsav_alvo_global.R)
-- Cópia congelada: [`releases/v3.0.14/`](releases/v3.0.14/)
-- Notas: [`RELEASE_NOTES_v3.0.14.md`](RELEASE_NOTES_v3.0.14.md)
-- Release: [v3.0.14](https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.14)
+- Cópia congelada: [`releases/v3.0.15/`](releases/v3.0.15/)
+- Notas: [`RELEASE_NOTES_v3.0.15.md`](RELEASE_NOTES_v3.0.15.md)
+- Release: [v3.0.15](https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.15)
 
-A versão 3.0.14 explicita as 15 categorias de plantas vasculares nos indicadores de herbáceas e lenhosas. Permite aplicar exceções documentadas por ponto de interceptação a trepadeiras nativas vivas. A regra padrão permanece ativa quando não há um lote de exceções.
+A versão 3.0.15 acrescenta matrizes PDF vetoriais aos gráficos dos cadernos. Preserva os PNGs usados no Word e no HTML. O utilitário editorial opcional permite compor o PDF diagramado e aplicar compressão seletiva a fotografias e mapas.
+
+Consulte [Matrizes vetoriais](docs/FIGURAS_VETORIAIS_v315.md) e [Composição editorial](docs/COMPOSICAO_PDF_v315.md) para os requisitos, modos de execução e verificações.
+
+A versão 3.0.14 introduziu as 15 categorias de plantas vasculares nos indicadores de herbáceas e lenhosas. Permite aplicar exceções documentadas por ponto de interceptação a trepadeiras nativas vivas. A regra padrão permanece ativa quando não há um lote de exceções.
 
 Consulte [Componentes herbáceo e lenhoso](docs/COMPONENTES_HL_v314.md) antes de usar a opção de exceção. Os manifestos com dados de campo são privados e devem permanecer fora do repositório.
 
 A linha de base acumulada exige pelo menos duas campanhas anteriores elegíveis da mesma unidade amostral. Os relatórios incorporam revisões do CBC sobre continuidade do esforço, denominadores, símbolos e evidência de fogo.
 
-Consulte o [registro de validação](docs/VALIDACAO_PUBLICACAO_v314.json) e o [guia da versão](GUIA_USUARIO_v3.0.14.md) para identificar os testes e os limites de uso. No Windows, prefira o ZIP específico da release. O histórico do repositório contém nomes que diferem apenas pela capitalização.
+Consulte o [registro de validação](docs/VALIDACAO_PUBLICACAO_v315.json) e o [guia da versão](GUIA_USUARIO_v3.0.15.md) para identificar os testes e os limites de uso. No Windows, prefira o ZIP específico da release. O histórico do repositório contém nomes que diferem apenas pela capitalização.
 
 A paginação de conjuntos extensos de evidências, introduzida na v3.0.8, continua integrada ao relatório detalhado e às auditorias de páginas, células e hashes.
 
@@ -44,7 +48,7 @@ Na homologação da v3.0.6, FNB, PNI e PNM tiveram execução integral e confer�
 
 ## Manual e início rápido
 
-Consulte o [guia operacional](GUIA_USUARIO_v3.0.14.md), o
+Consulte o [guia operacional](GUIA_USUARIO_v3.0.15.md), o
 [manual geral da v3.0.8 em PDF](manual_usuario/manual_usuario_v3.0.8.pdf) ou a
 [versão navegável em HTML](manual_usuario/manual_usuario_v3.0.8.html).
 
@@ -380,10 +384,10 @@ Não extraia ZIPs manualmente e não misture produtos antigos com a entrada brut
 ## Uso básico
 
 1. Crie uma pasta limpa de execução.
-2. Copie `monitora_campsav_alvo_global_v3.0.14.R` para a raiz.
+2. Copie `monitora_campsav_alvo_global_v3.0.15.R` para a raiz.
 3. Crie `input/` e coloque apenas os arquivos de entrada pertinentes.
 4. Ajuste o bloco operacional do início do script, se necessário.
-5. Execute no RStudio ou com `Rscript monitora_campsav_alvo_global_v3.0.14.R`.
+5. Execute no RStudio ou com `Rscript monitora_campsav_alvo_global_v3.0.15.R`.
 6. Confira os produtos em `output/`, o manual em `manual_usuario/`, o relatório
    de validação em `output/07_validacao/` e a trilha técnica em
    `log/`.
@@ -507,15 +511,15 @@ Uma publicação deve confirmar:
 
 ## Estrutura do repositório
 
-- `monitora_campsav_alvo_global_v3.0.14.R`: script versionado atual.
+- `monitora_campsav_alvo_global_v3.0.15.R`: script versionado atual.
 - `monitora_campsav_alvo_global.R`: script canônico atual.
 - `R_monitora_campsav_alvo_global.R` e `R/monitora_campsav_alvo_global.R`: espelhos canônicos.
 - `VERSION`: versão pública atual.
 - `CHANGELOG.md`: histórico público de mudanças.
-- `RELEASE_NOTES_v3.0.14.md`: notas da versão atual.
-- `GUIA_USUARIO_v3.0.14.md`: roteiro operacional resumido.
-- `release_assets/v3.0.14/`: conjunto mínimo de artefatos da release.
-- `releases/v3.0.14/`: cópia congelada da versão.
+- `RELEASE_NOTES_v3.0.15.md`: notas da versão atual.
+- `GUIA_USUARIO_v3.0.15.md`: roteiro operacional resumido.
+- `release_assets/v3.0.15/`: conjunto mínimo de artefatos da release.
+- `releases/v3.0.15/`: cópia congelada da versão.
 - `docs/`: políticas e documentação auxiliar.
 
 ## Uso auxiliar de IA generativa
@@ -531,7 +535,7 @@ Ferramentas de IA não substituem a validação humana, a execução local do sc
 ## Como citar
 
 ```text
-CORRÊA, Danilo V. Monitora Campestre-Savânico — Alvo Global. Versão v3.0.14. GitHub, 2026. Disponível em: https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.14. Acesso em: DD mês AAAA.
+CORRÊA, Danilo V. Monitora Campestre-Savânico — Alvo Global. Versão v3.0.15. GitHub, 2026. Disponível em: https://github.com/danilovcorrea/Monitora-Campestre-Savanico/releases/tag/v3.0.15. Acesso em: DD mês AAAA.
 ```
 
 Repositório público: https://github.com/danilovcorrea/Monitora-Campestre-Savanico
