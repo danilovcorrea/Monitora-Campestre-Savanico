@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.0.14
+
+A versão 3.0.14 explicita as 15 categorias de plantas vasculares nos indicadores de herbáceas e lenhosas. Permite aplicar exceções documentadas por ponto de interceptação a trepadeiras nativas vivas. A regra padrão permanece ativa quando não há um lote de exceções.
+
+[Notas da versão](RELEASE_NOTES_v3.0.14.md) · [Regras e auditoria](docs/COMPONENTES_HL_v314.md)
+
 ## v3.0.13
 
 A v3.0.13 corrige a contagem de empates no teste de permutação pareada e a elegibilidade de subtipos de material botânico. Os resultados temporais, os intervalos e os destaques podem mudar. Gere uma nova rodada em pasta exclusiva e revise as interpretações antes de substituir produtos.
